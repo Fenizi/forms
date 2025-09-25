@@ -1,0 +1,9 @@
+Um framework é uma estrutura base com componentes pré-desenvolvidos que serve como alicerce para criar aplicações. Ele funciona como um molde que define como uma aplicação deve ser construída, seguindo regras e padrões estabelecidos.
+
+A principal característica é a inversão de controle: enquanto em uma biblioteca você chama as funções quando precisa, no framework é ele quem controla o fluxo da aplicação.
+
+Os frameworks oferecem componentes reutilizáveis já testados, acelerando o desenvolvimento e garantindo qualidade. Eles impõem padronização, facilitando o trabalho em equipe e a manutenção do código.
+
+A diferença principal é que uma biblioteca é como uma caixa de ferramentas que você usa quando precisa, enquanto um framework é uma estrutura que você segue.
+
+Exemplos populares incluem React e Angular para front-end, Django e Laravel para back-end. Frameworks são essenciais no desenvolvimento moderno por permitirem criar aplicações robustas de forma mais eficiente.
